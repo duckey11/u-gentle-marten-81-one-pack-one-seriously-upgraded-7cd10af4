@@ -18,7 +18,7 @@ Boil 400 ml water, high heat, 2 minutes. Add noodles, cook 2 minutes on medium h
 
 Variations: swap chicken for 60 g tofu plus 1 tsp miso. Swap spinach for 50 g cabbage and 1 tsp rice vinegar.
 
-Tips: undercook noodles by 1 minute so they stay springy. Add the egg last so its yolk stays runny. Add chilli crisp at the table, not in the pot, so it keeps its crackle."""
+Tips: undercook noodles by 1 minute so they stay springy. Add the egg last so its yolk stays gloriously runny. Add chilli crisp at the table, not in the pot, so it keeps its crackle."""
 
 REQUIRED_MARKERS = (
     "One pack",
